@@ -1,20 +1,20 @@
 {
-  "name": "django_decorator_include",
-  "package": "django-decorator-include",
-  "version": "1.0.0",
-  "title": "مكتبة django_decorator_include — مكتبة decorator_include للغة APL للغة APL",
-  "description": "مكتبة decorator_include للغة APL. كلمات عربية للغة APL تلف حزمة decorator_include.",
-  "entry": "django_decorator_include_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-decorator-include"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_decorator_include"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_decorator_include"
+ "name": "django_decorator_include",
+ "package": "django-decorator-include",
+ "version": "1.0.0",
+ "title": "مكتبة django_decorator_include للغة APL",
+ "description": "مكتبة decorator_include للغة APL. كلمات عربية للغة APL تلف حزمة decorator_include.",
+ "entry": "django_decorator_include_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-decorator-include"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_decorator_include"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_decorator_include"
 }
